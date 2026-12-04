@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/universal-truthfulness-hyperplane-llms
 excerpt: "First author."
-date: 2024-01-01
+date: "2024"
 venue: "EMNLP"
 citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (2024). On the Universal Truthfulness Hyperplane Inside LLMs. <i>EMNLP 2024</i>.'
 ---
