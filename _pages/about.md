@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-Junteng Liu is a first-year PhD candidate at the HKUST NLP Group at the Hong Kong University of Science and Technology (HKUST), advised by Professor Junxian He. Junteng graduated from Shanghai Jiao Tong University (SJTU) in June 2024 and researches natural language processing and machine learning.
+Junteng Liu is a first-year PhD candidate at the HKUST NLP Group at the Hong Kong University of Science and Technology (HKUST). The group is led by Professor Junxian He, who is also Junteng's PhD supervisor. Junteng graduated from Shanghai Jiao Tong University (SJTU) in June 2024 and researches natural language processing and machine learning.
 
 ## Academic Background
 
@@ -38,7 +38,7 @@ Junteng Liu is a first-year PhD candidate at the HKUST NLP Group at the Hong Kon
 
 ## Publications
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*. **First author.**
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*. **First author.** GitHub code repository available.
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. *arXiv*. **First author.** GitHub code repository: Vision4Chart.
 
